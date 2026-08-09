@@ -11,6 +11,7 @@
 <img align="center" alt="Js-icon" height="35" width="40" src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-original.svg">
 <img align="center" alt="Py-icon" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
 <img align="center" alt="VS-icon" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg">
+<img align="center" alt="VS-icon" height="35" width="40" src="https://github.com/devicons/devicon/blob/master/icons/postman/postman-original.svg">
 </div><br>
 
 ### GitHub Stats
