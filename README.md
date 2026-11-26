@@ -15,10 +15,6 @@
 <img align="center" alt="Postman-icon" height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg">
 </div><br>
 
-### GitHub Stats
-
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Mohamedlpr&show_icons=true&include_all_commits=true&theme=github_dark_dimmed)](https://github-stats-extended.vercel.app/api?username=Mohamedlpr&show_icons=true&include_all_commits=true&theme=github_dark_dimmed)
-
 <div> 
 <a href="mailto:m.osama.dev@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
 </div>
